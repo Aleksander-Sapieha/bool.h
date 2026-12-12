@@ -4,7 +4,7 @@ A simple C header for boolean operations, providing a `bool_to_string` function 
 
 ## Installation
 
-Copy the `src/bool.h` file to your project's include directory or use the provided Makefile to install it to `/usr/local/include/sourceguy/bool.h`.
+Copy the `src/bool.h` file to your project's include directory or use the provided C script to install it to `/usr/local/include/sourceguy/bool.h`.
 
 ## Usage
 
