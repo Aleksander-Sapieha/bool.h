@@ -1,7 +1,9 @@
 #ifndef BOOL_H
 #define BOOL_H
 
-#ifndef __cplusplus
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 #define __BOOL_H_VERSION__ 1
 
@@ -9,7 +11,8 @@ const char* bool_to_string(bool value){
     return value ? "true" : "false";
 }
 
-#else
+#ifdef __cplusplus
+}
 #warning "This header is intended for C, not C++"
 #endif // __cplusplus
 
