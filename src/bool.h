@@ -1,5 +1,5 @@
-#ifndef BOOL_H89
-#define BOOL_H89
+#ifndef BOOL_H
+#define BOOL_H
 
 #ifdef __cplusplus
 extern "C" {
@@ -23,4 +23,4 @@ const char* bool_to_string(bool value){
 #warning "This header is intended for C, not C++"
 #endif // __cplusplus
 
-#endif // BOOL_H89
+#endif // BOOL_H
